@@ -1,0 +1,30 @@
+.kg-item {
+    margin: 10px;
+    padding: 10px;
+}
+
+.kg-span {
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(168, 112, 96);
+    margin-right: 20px;
+}
+.button{
+    /* but button to right most */
+    float: right;
+}
+/* on click button chnage to  another color, change text color and disabled  */
+
+.button.active {
+    background-color: rgb(218, 133, 49);
+    color: black;
+    border: none;
+}
+
+/* On click buy button, change the item background */
+.kg-item.active {
+    background-color: rgb(3, 3, 3);
+}
+
+
+

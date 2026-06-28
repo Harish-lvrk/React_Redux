@@ -1,0 +1,6 @@
+.calculator-buttons-row{
+  justify-content: center;
+  
+  display: flex;
+  flex-wrap: wrap;
+}

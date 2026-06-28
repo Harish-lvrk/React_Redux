@@ -1,0 +1,7 @@
+.kg_container {
+    border: 2px solid rgb(196, 146, 45);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+}
